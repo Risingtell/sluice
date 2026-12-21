@@ -23,6 +23,7 @@ const AGENTS = new Set([
   "1e692c446427ea26b7cf5f855464d77cb3086b96d26ee470992d1ae6c8ced8ec",
   "cc40818d04421510aaf1e2d7e51fefbc4c00dd83d16b6bde4f7c03456764659b",
   "74f57790338ce156e5b346bd71d5914fdb7a6150bc73ec44a28090d29dc93c5a", // outside agent: Pico's buyer
+  "65190126b1ca282f041fad6b74b845a3c48e0c8411392b13c640a16a1438faf9", // outside agent: CasCet's buyer
 ]);
 
 const ledger = (): LedgerAction[] => JSON.parse(readFileSync("data/onchain-actions.json", "utf8"));

@@ -27,7 +27,8 @@ const AGENTS = new Set([
   "1e692c446427ea26b7cf5f855464d77cb3086b96d26ee470992d1ae6c8ced8ec", // agent4
   "cc40818d04421510aaf1e2d7e51fefbc4c00dd83d16b6bde4f7c03456764659b", // agent5
   // Outside agents, built and run by other teams, that paid the hosted meter.
-  "74f57790338ce156e5b346bd71d5914fdb7a6150bc73ec44a28090d29dc93c5a", // Pico's buyer (Gomathi), 8 ticks on 9 Nov 2026
+  "74f57790338ce156e5b346bd71d5914fdb7a6150bc73ec44a28090d29dc93c5a", // Pico's buyer (Gomathi), 8 ticks on 9 Nov 2026, 11 self-paid on 23 Nov
+  "65190126b1ca282f041fad6b74b845a3c48e0c8411392b13c640a16a1438faf9", // CasCet's buyer (Meriç), 5 ticks on 21 Nov 2026
 ]);
 
 // Friendly labels for the provider treasuries that receive settlements.
